@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "sites": [
+    {"id": "amazon.fr", "nom": "Amazon", "recherche": "https://www.amazon.fr/s?k={q}", "motifProduit": "/dp/[A-Z0-9]{10}",
+     "selecteurs": ["#tp_price_block_total_price_ww .a-offscreen", ".priceToPay", ".apex-pricetopay-value", "#corePrice_feature_div .a-offscreen", "#corePriceDisplay_desktop_feature_div .a-offscreen", "#apex_desktop .a-price .a-offscreen", "#priceblock_ourprice", "#priceblock_dealprice", "#price_inside_buybox", ".a-price:not(.a-text-price) .a-offscreen"]},
+    {"id": "e.leclerc", "nom": "E.Leclerc", "recherche": "https://www.e.leclerc/recherche?q={q}", "motifProduit": "/fp/"},
+    {"id": "lidl.fr", "nom": "Lidl", "recherche": "https://www.lidl.fr/q/search?q={q}", "rechercheSecours": "https://www.lidl.fr/q/api/search?q={q}&assortment=FR&locale=fr_FR&version=v2.0.0", "motifProduit": "/p/[^/?]+/p\\d+",
+     "selecteurs": [".m-price__price", ".ods-price__value", "[data-qa-label=price]"]},
+    {"id": "carrefour.fr", "nom": "Carrefour", "recherche": "https://www.carrefour.fr/s?q={q}", "motifProduit": "/p/[^/?]+"},
+    {"id": "cdiscount.com", "nom": "Cdiscount", "recherche": "https://www.cdiscount.com/search/10/{q}.html", "motifProduit": "/f-\\d+-[^/]+\\.html",
+     "selecteurs": [".fpPrice", "[itemprop=price]", ".c-price"]},
+    {"id": "temu.com", "nom": "Temu", "recherche": "https://www.temu.com/fr/search_result.html?search_key={q}", "motifProduit": "-g-\\d+\\.html", "parDefaut": false, "navigateur": true},
+    {"id": "aliexpress.com", "nom": "AliExpress", "recherche": "https://fr.aliexpress.com/w/wholesale-{q-}.html", "motifProduit": "/item/\\d+\\.html", "parDefaut": false, "navigateur": true},
+    {"id": "fnac.com", "nom": "Fnac", "recherche": "https://www.fnac.com/SearchResult/ResultList.aspx?Search={q}", "motifProduit": "fnac\\.com/(mp\\d+/|a\\d+/)",
+     "selecteurs": [".f-faPriceBox__price", ".userPrice", ".f-priceBox-price"]},
+    {"id": "darty.com", "nom": "Darty", "recherche": "https://www.darty.com/nav/recherche?text={q}", "motifProduit": "/nav/achat/.+\\.html",
+     "selecteurs": [".product_price", ".darty_prix", "[data-automation-id=product_price]"]},
+    {"id": "decathlon.fr", "nom": "Decathlon", "recherche": "https://www.decathlon.fr/search?Ntt={q}", "motifProduit": "/p/[^?#]+/(_/R-p-[\\w-]+|\\d+/[\\w-]+)",
+     "selecteurs": [".vtmn-price", "[data-part=price]"]},
+    {"id": "boulanger.com", "nom": "Boulanger", "recherche": "https://www.boulanger.com/resultats?tr={q}", "motifProduit": "/ref/\\d+",
+     "selecteurs": [".price__amount", ".fix-price", "[class*=price__amount]"]},
+    {"id": "ldlc.com", "nom": "LDLC", "recherche": "https://www.ldlc.com/recherche/{q}/", "motifProduit": "/fiche/P[A-Z]\\d+\\.html",
+     "selecteurs": [".price .price", ".saleBlock .price"]},
+    {"id": "rakuten.com", "nom": "Rakuten", "recherche": "https://fr.shopping.rakuten.com/search/{q}", "motifProduit": "/(offer/buy|mfp)/\\d+",
+     "selecteurs": ["[data-qa=price]", ".price"]},
+    {"id": "shein.com", "nom": "Shein", "recherche": "https://fr.shein.com/pdsearch/{q}/", "motifProduit": "-p-\\d+\\.html", "parDefaut": false}
+  ]
+}
