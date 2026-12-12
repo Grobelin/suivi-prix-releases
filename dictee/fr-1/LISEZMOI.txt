@@ -1,0 +1,4 @@
+Modèle de dictée française de l'app Suivi de prix (téléchargé une fois par l'app, puis utilisé hors ligne).
+Modèle : Kroko (Banafo), « sherpa-onnx-streaming-zipformer-fr-kroko-2025-08-06 », licence CC-BY-SA 4.0
+(https://huggingface.co/Banafo/Kroko-ASR). Fichiers d'origine coupés en morceaux de 20 Mo, sans autre modification.
+Moteur : sherpa-onnx (https://github.com/k2-fsa/sherpa-onnx), Apache-2.0.
