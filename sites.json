@@ -1,8 +1,8 @@
 {
-  "version": 5,
+  "version": 7,
   "sites": [
     {"id": "amazon.fr", "nom": "Amazon", "categories": ["JEU", "LIVRE", "BEBE", "VETEMENT", "BRICOLAGE", "MAISON", "TECH", "ALIMENTATION", "AUTRE"], "recherche": "https://www.amazon.fr/s?k={q}", "motifProduit": "/dp/[A-Z0-9]{10}",
-     "selecteurs": ["#tp_price_block_total_price_ww .a-offscreen", ".priceToPay", ".apex-pricetopay-value", "#corePrice_feature_div .a-offscreen", "#corePriceDisplay_desktop_feature_div .a-offscreen", "#apex_desktop .a-price .a-offscreen", "#priceblock_ourprice", "#priceblock_dealprice", "#price_inside_buybox", ".a-price:not(.a-text-price) .a-offscreen"]},
+     "selecteurs": ["#corePriceDisplay_mobile_feature_div .priceToPay", "#corePriceDisplay_desktop_feature_div .priceToPay", "#tp_price_block_total_price_ww .a-offscreen", "#apex_mobile_feature_div .priceToPay", "#apex_desktop .priceToPay", "#corePrice_mobile_feature_div .a-price:not(.a-text-price)", "#corePrice_desktop .a-price:not(.a-text-price)", "#corePrice_feature_div .a-price:not(.a-text-price)", "#apex_desktop .a-price:not(.a-text-price)", "#corePrice_feature_div .a-offscreen", "#addToCart input[name*=customerVisiblePrice][name*=amount]", "#price_inside_buybox", "#newBuyBoxPrice", "#priceblock_ourprice", "#priceblock_dealprice"]},
     {"id": "e.leclerc", "nom": "E.Leclerc", "categories": ["JEU", "LIVRE", "BEBE", "TECH", "ALIMENTATION", "AUTRE"], "recherche": "https://www.e.leclerc/recherche?q={q}", "motifProduit": "/fp/"},
     {"id": "lidl.fr", "nom": "Lidl", "categories": ["BRICOLAGE", "MAISON", "ALIMENTATION"], "recherche": "https://www.lidl.fr/q/search?q={q}", "rechercheSecours": "https://www.lidl.fr/q/api/search?q={q}&assortment=FR&locale=fr_FR&version=v2.0.0", "motifProduit": "/p/[^/?]+/p\\d+",
      "selecteurs": [".m-price__price", ".ods-price__value", "[data-qa-label=price]"]},
@@ -12,7 +12,7 @@
     {"id": "temu.com", "nom": "Temu", "recherche": "https://www.temu.com/fr/search_result.html?search_key={q}", "motifProduit": "-g-\\d+\\.html", "parDefaut": false, "navigateur": true},
     {"id": "aliexpress.com", "nom": "AliExpress", "recherche": "https://fr.aliexpress.com/w/wholesale-{q-}.html", "motifProduit": "/item/\\d+\\.html", "parDefaut": false, "navigateur": true},
     {"id": "fnac.com", "nom": "Fnac", "categories": ["JEU", "LIVRE", "TECH", "AUTRE"], "recherche": "https://www.fnac.com/SearchResult/ResultList.aspx?Search={q}", "motifProduit": "fnac\\.com/([^?#]*/)?(mp\\d+|a\\d+)(/|$)",
-     "selecteurs": [".f-faPriceBox__price", ".userPrice", ".f-priceBox-price"]},
+     "selecteurs": [".f-faPriceBox__price", ".userPrice", ".f-priceBox-price"], "navigateur": true},
     {"id": "darty.com", "nom": "Darty", "categories": ["MAISON", "TECH"], "recherche": "https://www.darty.com/nav/recherche?text={q}", "motifProduit": "/nav/achat/.+\\.html",
      "selecteurs": [".product_price", ".darty_prix", "[data-automation-id=product_price]"]},
     {"id": "decathlon.fr", "nom": "Decathlon", "categories": ["VETEMENT"], "recherche": "https://www.decathlon.fr/search?Ntt={q}", "motifProduit": "/p/[^?#]+/(_/R-p-[\\w-]+|\\d+/[\\w-]+)",
