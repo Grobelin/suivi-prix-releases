@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "sites": [
     {"id": "amazon.fr", "nom": "Amazon", "categories": ["MEUBLE", "MAISON", "ELECTROMENAGER", "BRICOLAGE", "JARDIN", "ENTRETIEN", "JEU", "JOUET", "LIVRE", "JEU_VIDEO", "MUSIQUE", "CREATIF", "SPORT", "VETEMENT", "BIJOU", "BEAUTE", "SANTE", "BEBE", "TECH", "ALIMENTATION", "ANIMAUX", "AUTO", "BUREAU", "AUTRE"], "recherche": "https://www.amazon.fr/s?k={q}", "motifProduit": "/dp/[A-Z0-9]{10}",
      "selecteurs": ["#corePriceDisplay_mobile_feature_div .priceToPay", "#corePriceDisplay_desktop_feature_div .priceToPay", "#tp_price_block_total_price_ww .a-offscreen", "#apex_mobile_feature_div .priceToPay", "#apex_desktop .priceToPay", "#corePrice_mobile_feature_div .a-price:not(.a-text-price)", "#corePrice_desktop .a-price:not(.a-text-price)", "#corePrice_feature_div .a-price:not(.a-text-price)", "#apex_desktop .a-price:not(.a-text-price)", "#corePrice_feature_div .a-offscreen", "#addToCart input[name*=customerVisiblePrice][name*=amount]", "#price_inside_buybox", "#newBuyBoxPrice", "#priceblock_ourprice", "#priceblock_dealprice"]},
@@ -21,8 +21,6 @@
      "selecteurs": [".price__amount", ".fix-price", "[class*=price__amount]"]},
     {"id": "ldlc.com", "nom": "LDLC", "categories": ["TECH", "JEU_VIDEO", "BUREAU"], "recherche": "https://www.ldlc.com/recherche/{q}/", "motifProduit": "/fiche/P[A-Z]\\d+\\.html",
      "selecteurs": [".price .price", ".saleBlock .price"]},
-    {"id": "rakuten.com", "nom": "Rakuten", "categories": ["MEUBLE", "MAISON", "ELECTROMENAGER", "BRICOLAGE", "JARDIN", "ENTRETIEN", "JEU", "JOUET", "LIVRE", "JEU_VIDEO", "MUSIQUE", "CREATIF", "SPORT", "VETEMENT", "BIJOU", "BEAUTE", "SANTE", "BEBE", "TECH", "ALIMENTATION", "ANIMAUX", "AUTO", "BUREAU", "AUTRE"], "recherche": "https://fr.shopping.rakuten.com/search/{q}", "motifProduit": "/(offer/buy|mfp)/\\d+",
-     "selecteurs": ["[data-qa=price]", ".price"]},
     {"id": "shein.com", "nom": "Shein", "categories": ["VETEMENT", "BIJOU"], "recherche": "https://fr.shein.com/pdsearch/{q}/", "motifProduit": "-p-\\d+\\.html", "parDefaut": false},
     {"id": "leroymerlin.fr", "nom": "Leroy Merlin", "categories": ["BRICOLAGE", "JARDIN", "MEUBLE"], "recherche": "https://www.leroymerlin.fr/search?q={q}", "motifProduit": "/produits/.+-\\d{8}\\.html", "parDefaut": false,
      "selecteurs": ["[data-cerberus=price-value]", ".m-price__line", "[class*=price] [class*=integer]"]},
